@@ -1,5 +1,7 @@
 # Simple Calculator
 
+![A screenshot of the simple calculator program running in the terminal.]([simple-calculator.png, simple-calculator-division.png])
+
 This is a simple command-line calculator program written in Python. It allows users to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
 
 ## Features
