@@ -10,6 +10,24 @@ This is a simple command-line calculator program written in Python. It allows us
 * Continuous Operation: The calculator runs in a loop until the user decides to exit.
 * Error Handling: It can handle invalid inputs, such as non-numeric values.
 
+## Usage
+
+After running the program, you will be prompted to enter a calculation.
+
+Example:
+
+Enter the first number: 5
+Enter the operation (+, -, *, /): +
+Enter the second number: 3
+
+Result: 8.0
+
+Do you want to continue? (yes/no): no
+
+## Contributing
+
+Contributions are welcome! If you have any suggestions for improvements or bug fixes, feel free to open an issue or submit a pull request.
+
 ## How to Run
 
 1.  Make sure you have Python installed on your system.
